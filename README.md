@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Aditya Singh 👋</h1>
-<h3 align="center">Backend Engineer building production ML & agentic systems in Python</h3>
+<h3 align="center">Backend Engineer building production Machine Learning & agentic systems in Python</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=RAG+%2B+Agentic+AI+in+production;100+QPS+search+%40+99.7%25+uptime;10k+calls%2Fday+anomaly+detection;Forward+Deployed+%2B+Backend+Engineer" alt="Typing SVG" />
@@ -16,8 +16,9 @@
 ### 🚀 About Me
 
 - 🔭 Backend & ML Systems Engineer — ex **Samsung R&D**, **QLink**, **Turbostart**, **YSecIT**
-- 🧠 Building **RAG pipelines** and **agentic AI systems** that run in production, not just notebooks
-- ⚙️ Core stack: **Python · FastAPI · Flask · C++**, with ML/GenAI on **LangChain · FAISS · HuggingFace · PyTorch**
+- 🧠 Building **Machine Learning**, **RAG pipelines**, and **agentic AI systems** that run in production, not just notebooks
+- ⚙️ Core stack: **Python · FastAPI · Flask · C++**, with ML on **PyTorch · TensorFlow · scikit-learn** and GenAI on **LangChain · FAISS · HuggingFace**
+- 📊 ML work spans time-series forecasting, classification, anomaly detection, and model deployment — not just training, but shipping models as production services
 - 📈 Shipped systems at scale: 100 QPS RAG search @ 99.7% uptime · 10k calls/day anomaly detection · 99.8% CI/CD uptime across 12 services
 - 🎓 B.E. Mathematics & Computing, Delhi Technological University
 - 🏆 LeetCode Global Top 2% (500+ problems) · Mentored 50+ engineers at Scaler Academy (18 placed at FAANG)
@@ -34,6 +35,7 @@
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
