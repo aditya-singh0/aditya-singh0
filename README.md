@@ -22,7 +22,7 @@
 - 📈 Shipped systems at scale: 100 QPS RAG search @ 99.7% uptime · 10k calls/day anomaly detection · 99.8% CI/CD uptime across 12 services
 - 🎓 B.E. Mathematics & Computing, Delhi Technological University
 - 🏆 LeetCode Global Top 2% (500+ problems) · Mentored 50+ engineers at Scaler Academy (18 placed at FAANG)
-- 👀 Actively looking for **Forward Deployed** and **Backend Engineering** roles
+- 👀 Actively looking for **Forward Deployed** and **Backend Engineering** and **Machine learning** roles
 
 ---
 
