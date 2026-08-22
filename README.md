@@ -15,7 +15,7 @@
 
 ### 🚀 About Me
 
-- 🔭 Backend & ML Systems Engineer — ex **Samsung R&D**, **QLink**, **Turbostart**, **YSecIT**
+- 🔭 Backend & ML Systems Engineer — ex **Samsung R&D**, **QLink**, 
 - 🧠 Building **Machine Learning**, **RAG pipelines**, and **agentic AI systems** that run in production, not just notebooks
 - ⚙️ Core stack: **Python · FastAPI · Flask · C++**, with ML on **PyTorch · TensorFlow · scikit-learn** and GenAI on **LangChain · FAISS · HuggingFace**
 - 📊 ML work spans time-series forecasting, classification, anomaly detection, and model deployment — not just training, but shipping models as production services
