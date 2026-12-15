@@ -30,4 +30,4 @@
 
 - **Telecom anomaly detection:** 10K calls/day, sub-100ms P99 latency, 18% reduction in false positives.
 
-- - 🏅 Hackathon Participant: Azentio Hackathon (QLoRA fine-tuning of Qwen2-1.5B-Instruct on a lending dataset)
+- - 🏅 Hackathon Participant and judge: Azentio Hackathon (QLoRA fine-tuning of Qwen2-1.5B-Instruct on a lending dataset)
