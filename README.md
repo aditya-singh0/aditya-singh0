@@ -1,9 +1,5 @@
 <h1 align="center">Hi, I'm Aditya Singh 👋</h1>
-<h3 align="center">Backend Engineer building production Machine Learning & agentic systems in Python</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=RAG+%2B+Agentic+AI+in+production;100+QPS+search+%40+99.7%25+uptime;10k+calls%2Fday+anomaly+detection;Forward+Deployed+%2B+Backend+Engineer" alt="Typing SVG" />
-</p>
+<h3 align="center">AI Platform Engineer building production RAG, agentic AI & ML backend systems</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-singh-21092000/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -15,14 +11,13 @@
 
 ### 🚀 About Me
 
-- 🔭 Backend & ML Systems Engineer — ex **Samsung R&D**, **QLink**, 
-- 🧠 Building **Machine Learning**, **RAG pipelines**, and **agentic AI systems** that run in production, not just notebooks
-- ⚙️ Core stack: **Python · FastAPI · Flask · C++**, with ML on **PyTorch · TensorFlow · scikit-learn** and GenAI on **LangChain · FAISS · HuggingFace**
-- 📊 ML work spans time-series forecasting, classification, anomaly detection, and model deployment — not just training, but shipping models as production services
-- 📈 Shipped systems at scale: 100 QPS RAG search @ 99.7% uptime · 10k calls/day anomaly detection · 99.8% CI/CD uptime across 12 services
+- 🧠 **AI Platform Engineer** at **Conga** (Sep 2026–Present), building AI features for Business Applications
+- 🔭 Previously **Samsung R&D** (Design Intelligence Platform) and **QLink Technologies**
+- ⚙️ Building **RAG pipelines**, **agentic AI systems**, and **multi-tenant microservices** that run in production, not just notebooks
+- 📊 Shipped at scale: 100 QPS RAG search @ 99.7% uptime · 10K calls/day anomaly detection (sub-100ms P99) · 99.8% CI/CD uptime across 12 ML services
 - 🎓 B.E. Mathematics & Computing, Delhi Technological University
-- 🏆 LeetCode Global Top 2% (500+ problems) · Mentored 50+ engineers at Scaler Academy (18 placed at FAANG)
-- 👀 Actively looking for **Forward Deployed** and **Backend Engineering** and **Machine learning** roles
+- 🏆 LeetCode Top 2% (500+ problems) · Mentored 50+ engineers at Scaler Academy (18 placed at FAANG)
+- 👀 Open to **Forward Deployed Engineer**, **AI Platform**, and **Backend / ML Engineering** roles
 
 ---
 
@@ -35,7 +30,6 @@
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
@@ -43,6 +37,15 @@
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 </p>
+
+---
+
+### 💼 Highlights
+
+- **Agentic AI + RAG platform (Samsung R&D):** Backend over 10,000+ Figma files, UX reports, Jira tickets, and Confluence pages. Cut design research time from hours to under 2 minutes at 91% top-3 retrieval accuracy.
+- **High-throughput ASR inference (Whisper):** 5,000 min/day at 96% accuracy and sub-200ms latency.
+- **Document-understanding API:** Transformer-based extraction at 95% accuracy on unstructured real-estate documents, built for external integration.
+- **Telecom anomaly detection:** 10K calls/day, sub-100ms P99 latency, 18% reduction in false positives.
 
 ---
 
