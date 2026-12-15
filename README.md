@@ -29,3 +29,5 @@
 - **Document-understanding API:** Transformer-based extraction at 95% accuracy on unstructured real-estate documents, built for external integration.
 
 - **Telecom anomaly detection:** 10K calls/day, sub-100ms P99 latency, 18% reduction in false positives.
+
+- - 🏅 Hackathon Participant: Azentio Hackathon (QLoRA fine-tuning of Qwen2-1.5B-Instruct on a lending dataset)
